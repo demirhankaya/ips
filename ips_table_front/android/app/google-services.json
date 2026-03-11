@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "1010285668257",
+    "firebase_url": "https://game-position-default-rtdb.europe-west1.firebasedatabase.app",
+    "project_id": "game-position",
+    "storage_bucket": "game-position.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1010285668257:android:21f7b2facee17de37ecde0",
+        "android_client_info": {
+          "package_name": "com.example.ips_table_front"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBztQ856iiiZDN94loZs2l47E-tnv_f8EE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
